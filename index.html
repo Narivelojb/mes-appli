@@ -4,10 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#176b55">
 <title>Mes Applis - Narivelo</title>
-<link rel="icon" href="./icon-mes-applis.png">
-<link rel="apple-touch-icon" href="./icon-mes-applis.png">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="./icon-mes-applis.png?v=2">
+<link rel="apple-touch-icon" href="./icon-mes-applis.png?v=2">
+<link rel="manifest" href="./manifest.webmanifest?v=2">
 <style>
 :root{font-family:system-ui,Arial,sans-serif;--text:#18352d;--bg:#f3f7f5;--surface:#fff;--green:#176b55;--line:#dce7e1;--muted:#64756e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text)}
@@ -20,10 +19,13 @@ p.sub{color:var(--muted);margin:6px 0 18px}
 @media(max-width:380px){.grid{grid-template-columns:1fr}}
 a.card{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 12px;text-align:center;color:var(--text)}
 a.card:active{transform:scale(.98)}
+a.card.first{background:#176b55;color:#fff;border-color:#176b55}
+a.card.first .desc{color:#d5e7df}
 .icon{font-size:44px;line-height:1}
 .name{font-weight:800;font-size:1.05rem;margin-top:10px}
 .desc{font-size:.85rem;color:var(--muted);margin-top:4px}
 .badge{display:inline-block;margin-top:10px;background:#eaf4ef;color:#176b55;font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px}
+a.card.first .badge{background:#fff;color:#176b55}
 footer{text-align:center;color:#FF7A00;font-size:16px;font-weight:700;padding:26px}
 .note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.9rem;color:var(--muted);margin-top:16px;text-align:center}
 </style>
@@ -32,6 +34,8 @@ footer{text-align:center;color:#FF7A00;font-size:16px;font-weight:700;padding:26
 <div class="wrap">
 <header><h1>🧭 Mes Applis</h1><p class="sub">Tous mes liens au même endroit — clique pour ouvrir</p></header>
 <div class="grid">
+<a class="card first" href="https://narivelojb.github.io/convertisseur/"><div class="icon">🔄</div><div class="name">Convertisseur</div><div class="desc">Convertisseur universel</div><span class="badge">OUVRIR →</span></a>
+<a class="card" href="https://narivelojb.github.io/fusion/"><div class="icon">🧭</div><div class="name">FUSION - Mes 5 Applis</div><div class="desc">Toutes les applis ensemble</div><span class="badge">OUVRIR →</span></a>
 <a class="card" href="https://narivelojb.github.io/budget/"><div class="icon">💰</div><div class="name">Mon Budget</div><div class="desc">Revenus, dépenses, épargne</div><span class="badge">OUVRIR →</span></a>
 <a class="card" href="https://narivelojb.github.io/stock/"><div class="icon">📦</div><div class="name">Gestion de Stock</div><div class="desc">Stock, pièces, sorties</div><span class="badge">OUVRIR →</span></a>
 <a class="card" href="https://narivelojb.github.io/maintenance/"><div class="icon">🔧</div><div class="name">Maintenance</div><div class="desc">Équipements, interventions</div><span class="badge">OUVRIR →</span></a>
@@ -39,7 +43,7 @@ footer{text-align:center;color:#FF7A00;font-size:16px;font-weight:700;padding:26
 <a class="card" href="https://narivelojb.github.io/sonde/"><div class="icon">⛽</div><div class="name">SONDE GASOIL</div><div class="desc">Sondes, tanks, consommation</div><span class="badge">OUVRIR →</span></a>
 <a class="card" href="https://narivelojb.github.io/releve/"><div class="icon">🌡️</div><div class="name">Relevé des Paramètres</div><div class="desc">Journal Machine / Quart</div><span class="badge">OUVRIR →</span></a>
 <a class="card" href="https://narivelojb.github.io/journal/"><div class="icon">📝</div><div class="name">Journal des Travaux</div><div class="desc">Travaux journaliers M/V BALTIC TRADER</div><span class="badge">OUVRIR →</span></a>
-<a class="card" href="https://narivelojb.github.io/budget/"><div class="icon">📊</div><div class="name">Planning / Rotation</div><div class="desc">À remplacer par ton lien planning si différent</div><span class="badge">OUVRIR →</span></a>
+<a class="card" href="https://narivelojb.github.io/"><div class="icon">🏠</div><div class="name">Mon Site Principal</div><div class="desc">narivelojb.github.io</div><span class="badge">OUVRIR →</span></a>
 </div>
 <div class="note">Astuce : sur téléphone / tablette → menu ⋮ → Ajouter à l'écran d'accueil. Cette page devient une icône comme une appli.</div>
 <footer>Mes Applis by Narivelo 2026</footer>
